@@ -1,0 +1,13 @@
+schema: "classroom50/repo-config/v1"
+classroom: "exercises"
+assignment: "ex1"
+secret: "nm6zfxal"
+owner:
+  username: "zhan-ruiang"
+  id: 315417692
+  accepted_at: "2026-08-26T12:37:51Z"
+source:
+  owner: "nus-cs2030s-2627-s1"
+  owner_id: 308691842
+  repo: "ex1-skeleton"
+  branch: "master"
