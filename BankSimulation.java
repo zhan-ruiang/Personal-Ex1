@@ -37,10 +37,12 @@ class BankSimulation extends Simulation {
     }
 
     int id = 0;
+    Bank bank = new Bank(available);
     while (sc.hasNextDouble()) {
       double arrivalTime = sc.nextDouble();
       double serviceTime = sc.nextDouble();
-      initEvents[id] = new BankEvent(BankEvent.ARRIVAL, arrivalTime, id, serviceTime, available);
+      Customer currCustomer = new Customer(serviceTime, id);
+      initEvents[id] = new Arrival(currCustomer, bank, arrivalTime);
       id += 1;
     }
   }

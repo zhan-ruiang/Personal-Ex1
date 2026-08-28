@@ -73,7 +73,7 @@ class BankEvent extends Event {
       double serviceTime,
       int counterId,
       boolean[] available) {
-    // Call the constructor BankEvent(int, double, int)
+    // Call the constructor BankEvent(int, double, int )there should be another constructor
     this(eventType, time, customerId);
 
     // Initialize the fields
