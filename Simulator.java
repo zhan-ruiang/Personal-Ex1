@@ -6,8 +6,8 @@ import java.util.PriorityQueue;
  * It runs through the events and simulates each one until
  * the queue is empty.
  *
- * @author Adi Yoga S. Prabawa
- * @version 2026-2027 Sem 1
+ * @author Wei Tsang
+ * @version CS2030S AY25/26 Semester 2
  */
 public class Simulator {
   /** The event queue. */

@@ -4,8 +4,8 @@
  * simulation, inherit from this class and implement
  * the `getInitialEvents` method.
  *
- * @author Adi Yoga S. Prabawa
- * @version 2026-2027 Sem 1
+ * @author Wei Tsang
+ * @version CS2030S AY25/26 Semester 2
  */
 abstract class Simulation {
   /**
